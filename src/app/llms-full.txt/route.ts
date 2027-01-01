@@ -1,6 +1,7 @@
 import {
   AI_WORKFLOW,
   AUDIT_PRICE,
+  CERTIFICATIONS,
   CLIENTS,
   CONTACT_INFO,
   EDUCATION,
@@ -107,6 +108,8 @@ export function GET() {
       ...experience,
       '## Skills',
       skills,
+      '## Certifications',
+      bulletList(CERTIFICATIONS.map((c) => `${c.name}, ${c.issuer} (${formatMonthYear(c.date)})`)),
       '## Education',
       `${EDUCATION.degree}, ${EDUCATION.university} (${formatDateRange(EDUCATION.startDate, EDUCATION.endDate)})`,
       '## FAQ',

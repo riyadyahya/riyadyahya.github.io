@@ -3,6 +3,7 @@ import JsonLd from '@/components/JsonLd';
 import { resumeJsonLd } from '@/structuredData';
 import ProfileHeader from './components/ProfileHeader';
 import ExperienceTimeline from './components/ExperienceTimeline';
+import CertificationsSection from './components/CertificationsSection';
 import EducationSection from './components/EducationSection';
 import SkillsSection from './components/SkillsSection';
 
@@ -19,6 +20,7 @@ export default function ResumePage() {
         <ProfileHeader />
         <ExperienceTimeline />
         <SkillsSection />
+        <CertificationsSection />
         <EducationSection />
       </div>
     </div>

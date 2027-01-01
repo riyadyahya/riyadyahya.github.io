@@ -36,8 +36,8 @@ const Hero = () => {
 
         <div className="space-y-4 text-[16px] sm:text-[17px] leading-[1.65] text-neutral-700 max-w-[62ch]">
           <p>
-            I&apos;m an agentic engineer and fractional CTO, ten years in. I put AI agents into real products, and I build
-            with them too: Claude Code, custom subagents and MCP servers handle the routine work while I own the
+            I&apos;m an AI principal engineer, ten years in and certified by Toptal. I put AI agents into real products, and
+            I build with them too: Claude Code, custom subagents and MCP servers handle the routine work while I own the
             architecture and review every change.
           </p>
           <p>

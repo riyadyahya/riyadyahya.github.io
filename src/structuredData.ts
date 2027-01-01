@@ -1,4 +1,4 @@
-import { CONTACT_INFO, EXPERIENCE, FAQ, PERSONAL_INFO, SERVICES, SITE_URL, TOP_SKILLS } from '@/constants';
+import { CERTIFICATIONS, CONTACT_INFO, EXPERIENCE, FAQ, PERSONAL_INFO, SERVICES, SITE_URL, TOP_SKILLS } from '@/constants';
 
 const PERSON_ID = `${SITE_URL}/#person`;
 const WEBSITE_ID = `${SITE_URL}/#website`;
@@ -38,6 +38,12 @@ export const siteJsonLd = {
       address: { '@type': 'PostalAddress', addressCountry: 'PS' },
       sameAs: [CONTACT_INFO.linkedin, CONTACT_INFO.github],
       knowsAbout: TOP_SKILLS,
+      hasCredential: CERTIFICATIONS.map((c) => ({
+        '@type': 'EducationalOccupationalCredential',
+        name: c.name,
+        credentialCategory: 'certificate',
+        recognizedBy: { '@type': 'Organization', name: c.issuer },
+      })),
       alumniOf: [
         { '@type': 'CollegeOrUniversity', name: 'Birzeit University' },
         ...formerEmployers,

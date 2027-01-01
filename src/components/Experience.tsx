@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import Section from '@/components/Section';
-import { AI_WORKFLOW, CLIENTS, EXPERIENCE, STACK_SUMMARY } from '@/constants';
+import { AI_WORKFLOW, CERTIFICATIONS, CLIENTS, EXPERIENCE, STACK_SUMMARY } from '@/constants';
+import { formatMonthYear } from '@/utils/dates';
 
 type Position = {
   title: string;
@@ -89,6 +90,10 @@ const Experience = () => {
       <p className="mt-3 text-[15px] leading-[1.65] text-neutral-700 max-w-[62ch]">
         <span className="font-medium text-neutral-950">Agentic workflow: </span>
         {AI_WORKFLOW.join(', ')}.
+      </p>
+      <p className="mt-3 text-[15px] leading-[1.65] text-neutral-700 max-w-[62ch]">
+        <span className="font-medium text-neutral-950">Certification: </span>
+        {CERTIFICATIONS.map((c) => `${c.name}, ${c.issuer} (${formatMonthYear(c.date)})`).join('; ')}.
       </p>
       <Link
         href="/resume/"
