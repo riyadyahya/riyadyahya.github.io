@@ -13,7 +13,7 @@ import {
   SKILLS_DETAILED,
   STACK_SUMMARY,
 } from '@/constants';
-import { formatDateRange } from '@/utils/dates';
+import { formatDateRange, formatMonthYear } from '@/utils/dates';
 import { bulletList, link, markdownDocument, markdownResponse } from '@/utils/markdown';
 
 export const dynamic = 'force-static';
@@ -53,7 +53,7 @@ const results = RESULTS.flatMap((r) => [
 const clients = [
   '#### Selected clients',
   ...CLIENTS.flatMap((client) => [
-    `**${link(client.name, client.website)}**${client.legalName ? ` (${client.legalName})` : ''}, ${client.role}${client.past ? ' (past client)' : ''}`,
+    `**${link(client.name, client.website)}**${client.legalName ? ` (${client.legalName})` : ''}, ${client.role}${client.endDate ? ` (until ${formatMonthYear(client.endDate)})` : ''}`,
     bulletList(client.achievements),
   ]),
 ];

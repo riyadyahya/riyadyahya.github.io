@@ -219,7 +219,7 @@ export const CONTACT_INFO = {
 
 export const AUDIT_PRICE = '$1,500';
 
-// Mark a client with `past: true` once the engagement ends.
+// Give a client an `endDate` once the engagement ends. It then shows as past work.
 export const CLIENTS = [
   {
     name: 'BidSource',
@@ -247,7 +247,7 @@ export const CLIENTS = [
     legalName: '24x7 Direct Pty Ltd',
     website: 'https://instack.com.au/',
     role: 'Senior Solution Architect & Engineer',
-    past: true,
+    endDate: new Date(2026, 11, 1), // December 2026
     achievements: [
       'Led a 4-engineer team building a multi-tenant SaaS voice agent platform: customers design voice workflows, connect Twilio numbers and calendars, and upload knowledge bases to handle inbound and outbound calls.',
       'Cut the voice agent’s response latency roughly 3x, from 2 or 3 seconds to about 1 second, so conversations feel real-time.',

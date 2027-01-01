@@ -1,5 +1,5 @@
 import {CLIENTS, EXPERIENCE} from '@/constants';
-import {calculateDuration} from '@/utils/dates';
+import {calculateDuration, formatMonthYear} from '@/utils/dates';
 import DateRange from './DateRange';
 
 export default function ExperienceTimeline() {
@@ -71,7 +71,7 @@ export default function ExperienceTimeline() {
                                                     <span className="font-medium">{client.name}</span>
                                                 )}
                                                 {client.legalName && <span className="text-neutral-600"> ({client.legalName})</span>}
-                                                <span className="text-neutral-600">, {client.role}{client.past && ' (past client)'}</span>
+                                                <span className="text-neutral-600">, {client.role}{client.endDate && ` (until ${formatMonthYear(client.endDate)})`}</span>
                                             </p>
                                             <ul className="mt-1 list-disc marker:text-neutral-400 text-[14px] leading-[1.6] text-neutral-800 space-y-1 ml-4">
                                                 {client.achievements.map(achievement => (

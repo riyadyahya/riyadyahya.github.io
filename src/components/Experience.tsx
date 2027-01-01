@@ -21,7 +21,7 @@ const yearRange = (start: Date, end?: Date) => {
 };
 
 const clientNames = (past: boolean) =>
-  CLIENTS.filter((c) => Boolean(c.past) === past).map((c) => c.name).join(', ');
+  CLIENTS.filter((c) => Boolean(c.endDate) === past).map((c) => c.name).join(', ');
 
 const Experience = () => {
   const companies = Object.values(EXPERIENCE) as Company[];
