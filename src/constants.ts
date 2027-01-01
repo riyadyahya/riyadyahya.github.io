@@ -102,6 +102,7 @@ export const EXPERIENCE = {
         achievements: [
           "Partner with multiple companies as a fractional CTO and hands-on senior engineer, shipping full-stack product and platform work across Next.js, Supabase, NestJS, Node.js, and Python.",
           "Built and published three agent plugins, all live in Claude’s plugin directory: Yalla Bites (food ordering), North Metric (customer churn) and Canaan ERP (accounting and stock).",
+          "Co-founded North Metric, a customer churn product with an agent that works in Claude, ChatGPT and Cursor.",
           "Build AI, voice, and conversational features end-to-end, from LLM orchestration to real-time telephony and messaging integrations.",
           "Merged 250 pull requests across 9 repositories in 30 days with Claude Code: parallel sessions, rules in every repository, AI review against my own standards, and my approval on every change.",
           "Embed agentic development to speed up teams and raise code quality: fast AI-built prototypes, then production work with Claude Code, Cursor, custom subagents and MCP servers.",
