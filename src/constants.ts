@@ -103,7 +103,8 @@ export const EXPERIENCE = {
           "Partner with multiple companies as a fractional CTO and hands-on senior engineer, shipping full-stack product and platform work across Next.js, Supabase, NestJS, Node.js, and Python.",
           "Embed agentic development to speed up teams and raise code quality: fast AI-built prototypes, then production work with Claude Code, Cursor, custom subagents and MCP servers.",
           "Advise on software architecture, multi-cloud DevOps (Vercel, AWS, GCP), and scalable backend design for early- and growth-stage teams.",
-          "Build AI, voice, and conversational features end-to-end, from LLM orchestration to real-time telephony and messaging integrations."
+          "Build AI, voice, and conversational features end-to-end, from LLM orchestration to real-time telephony and messaging integrations.",
+          "Built and published three agent plugins, all live in Claude’s plugin directory: Yalla Bites (food ordering), North Metric (customer churn) and Canaan ERP (accounting and stock)."
         ]
       }
     ]
@@ -271,7 +272,7 @@ export const SERVICES = [
     title: 'AI and voice agents, end to end',
     problem: 'You want an assistant that can actually talk to your customers: in your app, on WhatsApp, or over the phone.',
     offer: 'I build the whole path: LLM orchestration, real-time speech with LiveKit, Deepgram and ElevenLabs, telephony through Twilio and Asterisk, WhatsApp messaging, and the Stripe billing around it.',
-    proof: 'Cut Instack AI’s voice agent response time from 2 or 3 seconds to about one, and built DataQueue’s conversational AI platform end to end.',
+    proof: 'Cut Instack AI’s voice agent response time from 2 or 3 seconds to about one, built DataQueue’s conversational AI platform end to end, and shipped three plugins that are live in Claude’s directory.',
   },
   {
     title: 'AI-built MVP to production',
@@ -292,6 +293,30 @@ export const SERVICES = [
     problem: 'Deploys feel risky, the cloud bill keeps growing, or the database struggles under load.',
     offer: 'Architecture reviews and hands-on fixes across Vercel, Supabase, AWS and GCP (GKE): Kubernetes, Terraform, CI/CD, message queues, and moving heavy queries off your main database.',
     proof: 'At Coretava: 3K+ concurrent users on 40% fewer AWS resources, and analytics queries cut from 15 minutes to 30 seconds.',
+  },
+];
+
+export const PLUGINS = [
+  {
+    company: 'Yalla Bites',
+    title: 'Order dinner from a home chef without leaving Claude',
+    body: 'Claude finds dishes nearby, builds the cart and tracks the delivery. It confirms the items and the total first, and the customer pays on a secure Stripe page, so the agent never touches a card.',
+    stack: ['Claude plugin', 'MCP', 'Agent skills', 'Stripe'],
+    link: { href: 'https://github.com/yalla-bites/claude-plugins', label: 'See the plugin on GitHub' },
+  },
+  {
+    company: 'North Metric',
+    title: 'A churn agent that asks before it acts',
+    body: 'Claude sees which paying customers are likely to leave and why, then drafts a move for each one. Access is read-only by default, approving a move needs the right role, and every connection has an hourly limit. It also works with ChatGPT, Cursor and VS Code.',
+    stack: ['Claude plugin', 'MCP', 'Role-based access', 'Stripe'],
+    link: { href: 'https://northmetric.io/integrations/mcp', label: 'Read the North Metric setup guide' },
+  },
+  {
+    company: 'Canaan ERP',
+    title: 'Ask your company’s books a question, in Arabic or English',
+    body: 'Connects Claude to an accounting, sales and stock system for businesses in Palestine. Its 20 tools cover sales, late payers, cheques and stock, and it can turn a photo of a supplier’s bill into a draft. It can’t issue, pay or delete anything. It also works with ChatGPT.',
+    stack: ['Claude plugin', 'MCP', 'Agent skills', 'Arabic and English'],
+    link: { href: 'https://canaanhq.app/en/assistants', label: 'Read the Canaan setup guide' },
   },
 ];
 

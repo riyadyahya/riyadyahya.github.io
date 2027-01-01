@@ -7,6 +7,7 @@ import {
   EXPERIENCE,
   FAQ,
   PERSONAL_INFO,
+  PLUGINS,
   RESULTS,
   SERVICES,
   SITE_URL,
@@ -43,6 +44,12 @@ const mvpToProduction = [
     link('AI-written codebase audit for Cursor, Windsurf and Claude Code', `${SITE_URL}/ai-codebase-audit/`),
   ]),
 ];
+
+const plugins = PLUGINS.flatMap((p) => [
+  `### ${p.company}: ${p.title}`,
+  p.body,
+  `Stack: ${p.stack.join(', ')}. ${link(p.link.label, p.link.href)}`,
+]);
 
 const results = RESULTS.flatMap((r) => [
   `### ${r.company}: ${r.title}`,
@@ -91,6 +98,9 @@ export function GET() {
       '## Services',
       ...services,
       ...mvpToProduction,
+      '## Live agent plugins',
+      'All three are in Claude’s plugin directory.',
+      ...plugins,
       '## Selected results',
       ...results,
       '## Experience',
