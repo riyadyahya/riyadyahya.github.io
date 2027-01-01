@@ -53,7 +53,7 @@ const results = RESULTS.flatMap((r) => [
 const clients = [
   '#### Selected clients',
   ...CLIENTS.flatMap((client) => [
-    `**${link(client.name, client.website)}**${client.legalName ? ` (${client.legalName})` : ''}, ${client.role}`,
+    `**${link(client.name, client.website)}**${client.legalName ? ` (${client.legalName})` : ''}, ${client.role}${client.past ? ' (past client)' : ''}`,
     bulletList(client.achievements),
   ]),
 ];
@@ -69,7 +69,7 @@ const experience = Object.values(EXPERIENCE).flatMap((company) =>
 
 const skills = bulletList([
   `Day-to-day stack: ${STACK_SUMMARY.join(', ')}`,
-  `AI-native workflow: ${AI_WORKFLOW.join(', ')}`,
+  `Agentic workflow: ${AI_WORKFLOW.join(', ')}`,
   ...Object.entries(SKILLS_DETAILED).map(([category, items]) => `${category}: ${items.join(', ')}`),
 ]);
 

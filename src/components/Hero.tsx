@@ -30,18 +30,20 @@ const Hero = () => {
           </div>
         </div>
 
-        <h1 className="max-w-[22ch] text-[34px] sm:text-[46px] leading-[1.1] tracking-tight font-semibold mb-6 text-neutral-950">
+        <h1 className="max-w-[26ch] text-balance text-[34px] sm:text-[46px] leading-[1.1] tracking-tight font-semibold mb-6 text-neutral-950">
           {PERSONAL_INFO.tagline}
         </h1>
 
         <div className="space-y-4 text-[16px] sm:text-[17px] leading-[1.65] text-neutral-700 max-w-[62ch]">
           <p>
-            I&apos;m a fractional CTO and hands-on senior engineer, ten years in. Right now I&apos;m building real-time voice agents
-            with Instack AI, freight pricing software with BidSource, and a home-chef marketplace with Yalla Bites.
+            I&apos;m an agentic engineer and fractional CTO, ten years in. I put AI agents into real products, and I build
+            with them too: Claude Code, custom subagents and MCP servers handle the routine work while I own the
+            architecture and review every change.
           </p>
           <p>
-            Most recently I led full-stack and DevOps at DataQueue, shipping a conversational AI platform on Next.js,
-            NestJS and GKE. Before that, I spent five years as lead engineer at Coretava.
+            Right now I&apos;m building freight pricing software with BidSource and a home-chef marketplace with Yalla
+            Bites. Recently I led the team behind Instack AI&apos;s voice agents, and full-stack and DevOps for
+            DataQueue&apos;s conversational AI platform. Before that, I spent five years as lead engineer at Coretava.
           </p>
         </div>
 

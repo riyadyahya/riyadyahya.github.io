@@ -2,16 +2,25 @@ export const SITE_URL = 'https://riyadyahya.github.io';
 
 export const PERSONAL_INFO = {
   name: "Riyad Yahya",
-  title: "Fractional CTO & Senior Engineer",
-  tagline: "I help early- and growth-stage teams ship AI products, and the platforms they run on.",
-  description: "Fractional CTO and hands-on senior engineer helping early- and growth-stage teams ship AI and voice products on Next.js, Supabase, NestJS, AWS and GCP. Ten years in; previously DataQueue, Coretava and Freightos.",
-  summary: "Fractional CTO and hands-on senior engineer, ten years in. I partner with multiple companies to own architecture and lead engineering while building alongside the team. I ship AI and voice products, and platforms on Next.js / NestJS with multi-cloud DevOps, using AI dev tools like Claude Code, Cursor, and custom subagents. Most recently I led full-stack and DevOps at DataQueue; before that, Lead Software Engineer at Coretava for ~5 years.",
+  title: "Agentic Engineer & Fractional CTO",
+  tagline: "I build AI agents, and help teams build software with them.",
+  description: "Agentic engineer and fractional CTO. I build AI and voice agents, and help teams ship software with Claude Code, Cursor and custom subagents. Ten years in; previously DataQueue, Coretava and Freightos.",
+  summary: "Agentic engineer and fractional CTO, ten years in. I build AI and voice agents, and help teams build software with agents: Claude Code, Cursor, custom subagents and MCP servers. I own architecture and lead engineering while building alongside the team, on Next.js / NestJS with multi-cloud DevOps. Most recently I led full-stack and DevOps at DataQueue; before that, Lead Software Engineer at Coretava for ~5 years.",
   availability: "Taking on new projects",
   location: "Remote, based in Palestine",
   timezone: "UTC+2, UTC+3 in summer",
 };
 
 export const TOP_SKILLS = [
+  'Agentic Development',
+  'AI Agents',
+  'Agentic Coding',
+  'Claude Code',
+  'MCP Servers',
+  'Context Engineering',
+  'Prompt Engineering',
+  'Voice AI',
+  'Conversational AI',
   'Full-stack Development',
   'Next.js',
   'TypeScript',
@@ -25,17 +34,8 @@ export const TOP_SKILLS = [
   'MongoDB',
   'Redis',
   'MERN Stack',
-  'AI Agents',
-  'Voice AI',
-  'Conversational AI',
   'LiveKit',
   'Twilio',
-  'AI-Augmented Development',
-  'Vibe Coding',
-  'Agentic Coding',
-  'Prompt Engineering',
-  'Context Engineering',
-  'Claude Code',
   'Software Architecture',
   'Microservices',
   'AWS',
@@ -56,6 +56,12 @@ export const TOP_SKILLS = [
 ];
 
 export const SKILLS_DETAILED = {
+  'Agentic Development': [
+    'Agentic Coding', 'Claude Code', 'Cursor AI', 'Replit', 'Claude Agent SDK', 'Custom Subagents', 'MCP Servers', 'Prompt Engineering', 'Context Engineering', 'Spec-driven Development', 'Agentic Workflows', 'AI-Assisted Code Review', 'Automated Codebase Exploration', 'Anthropic API', 'OpenAI API', 'Gemini API'
+  ],
+  'AI & Voice': [
+    'LiveKit', 'Twilio Voice', 'Deepgram', 'ElevenLabs', 'OpenAI', 'Whisper', 'Llama', 'Ollama', 'Vertex AI', 'AI Agents', 'AI Agent Orchestration', 'Agentic AI Systems', 'RAG (knowledge bases)', 'Large Language Models (LLMs)', 'Speech-to-Text', 'Text-to-Speech', 'Asterisk', 'Vital PBX', 'SIP'
+  ],
   Languages: [
     'TypeScript', 'JavaScript', 'Python', 'SQL', 'GraphQL', 'HTML', 'CSS'
   ],
@@ -71,17 +77,11 @@ export const SKILLS_DETAILED = {
   'DevOps & Cloud': [
     'Vercel', 'GCP (GKE)', 'AWS (ECS, EC2, EKS, Lambda, S3, CloudFront)', 'Docker', 'Kubernetes', 'Terraform', 'GitHub Actions', 'Jenkins', 'CI/CD Pipelines'
   ],
-  'AI & Voice': [
-    'LiveKit', 'Twilio Voice', 'Deepgram', 'ElevenLabs', 'OpenAI', 'Whisper', 'Llama', 'Ollama', 'Vertex AI', 'AI Agents', 'AI Agent Orchestration', 'Agentic AI Systems', 'RAG (knowledge bases)', 'Large Language Models (LLMs)', 'Speech-to-Text', 'Text-to-Speech', 'Asterisk', 'Vital PBX', 'SIP'
-  ],
   'Integrations & APIs': [
     'Stripe (Connect, Checkout, Billing)', 'Twilio', 'WhatsApp Business API', 'Gmail API', 'SendGrid', 'Nash', 'Shippo', 'Auth0', 'Amazon Cognito', 'Shopify', 'VTEX', 'Magento', 'WooCommerce', 'Pub/Sub', 'Apollo'
   ],
   'Testing & Tooling': [
     'Jest', 'Mocha', 'Sentry', 'Kibana', 'Google Analytics', 'Git', 'GitHub', 'Webpack', 'Figma'
-  ],
-  'AI-Augmented Development': [
-    'Vibe Coding', 'Agentic Coding', 'Claude Code', 'Cursor AI', 'Replit', 'Claude Agent SDK', 'Custom Subagents', 'MCP Servers', 'Prompt Engineering', 'Context Engineering', 'Spec-driven Development', 'Agentic Workflows', 'AI-Assisted Code Review', 'Automated Codebase Exploration', 'Anthropic API', 'OpenAI API', 'Gemini API'
   ],
   'Architecture & Leadership': [
     'Software Architecture', 'Solution Architecture', 'Technical Leadership', 'MERN Stack', 'Agile Software Development', 'Mentorship', 'Team Restructuring', 'Third-party Integration'
@@ -101,8 +101,8 @@ export const EXPERIENCE = {
         endDate: undefined, // Present
         achievements: [
           "Partner with multiple companies as a fractional CTO and hands-on senior engineer, shipping full-stack product and platform work across Next.js, Supabase, NestJS, Node.js, and Python.",
+          "Embed agentic development to speed up teams and raise code quality: fast AI-built prototypes, then production work with Claude Code, Cursor, custom subagents and MCP servers.",
           "Advise on software architecture, multi-cloud DevOps (Vercel, AWS, GCP), and scalable backend design for early- and growth-stage teams.",
-          "Embed AI-native delivery to speed up teams and raise code quality: vibe coding for fast prototypes, and agentic coding with Claude Code, Cursor, and custom subagents for production.",
           "Build AI, voice, and conversational features end-to-end, from LLM orchestration to real-time telephony and messaging integrations."
         ]
       }
@@ -219,20 +219,8 @@ export const CONTACT_INFO = {
 
 export const AUDIT_PRICE = '$1,500';
 
+// Mark a client with `past: true` once the engagement ends.
 export const CLIENTS = [
-  {
-    name: 'Instack AI',
-    legalName: '24x7 Direct Pty Ltd',
-    website: 'https://instack.com.au/',
-    role: 'Senior Solution Architect & Engineer',
-    achievements: [
-      'Leading a 4-engineer team building a multi-tenant SaaS voice agent platform: customers design voice workflows, connect Twilio numbers and calendars, and upload knowledge bases to handle inbound and outbound calls.',
-      'Cut the voice agent’s response latency roughly 3x, from 2 or 3 seconds to about 1 second, so conversations feel real-time.',
-      'Built and deployed LiveKit voice agents on AWS ECS, with Deepgram speech-to-text, ElevenLabs text-to-speech and OpenAI for reasoning.',
-      'Integrated Twilio telephony from the ground up, including regulated-number provisioning, regulatory bundles and toll-free support, plus per-number Stripe billing with failure rollbacks.',
-      'Built the structured call-data capture and workflow-variable engine, turning static call flows into data-aware ones.',
-    ],
-  },
   {
     name: 'BidSource',
     website: 'https://www.bidsource.io/',
@@ -254,27 +242,50 @@ export const CLIENTS = [
       'Integrated Nash for delivery orchestration and Shippo for shipping labels, and own CI/CD with GitHub Actions and Sentry monitoring.',
     ],
   },
+  {
+    name: 'Instack AI',
+    legalName: '24x7 Direct Pty Ltd',
+    website: 'https://instack.com.au/',
+    role: 'Senior Solution Architect & Engineer',
+    past: true,
+    achievements: [
+      'Led a 4-engineer team building a multi-tenant SaaS voice agent platform: customers design voice workflows, connect Twilio numbers and calendars, and upload knowledge bases to handle inbound and outbound calls.',
+      'Cut the voice agent’s response latency roughly 3x, from 2 or 3 seconds to about 1 second, so conversations feel real-time.',
+      'Built and deployed LiveKit voice agents on AWS ECS, with Deepgram speech-to-text, ElevenLabs text-to-speech and OpenAI for reasoning.',
+      'Integrated Twilio telephony from the ground up, including regulated-number provisioning, regulatory bundles and toll-free support, plus per-number Stripe billing with failure rollbacks.',
+      'Built the structured call-data capture and workflow-variable engine, turning static call flows into data-aware ones.',
+    ],
+  },
 ];
 
 export const SERVICES = [
+  {
+    title: 'Agentic development',
+    problem: 'Your team codes with Claude Code or Cursor, but the results are uneven: duplicated logic, changes too big to review, and tests that prove nothing.',
+    offer: 'I set up the rules files, custom subagents, MCP servers and CI checks that keep agents working with your architecture, and work alongside your team until they run it themselves. It can start with a fixed-price audit of your codebase.',
+    proof: 'I build this way every day, with Claude Code, Cursor, custom subagents and MCP servers, and I have led teams of 6 to 10 engineers.',
+    href: '/ai-codebase-audit/',
+    linkLabel: 'See how the codebase audit works',
+  },
+  {
+    title: 'AI and voice agents, end to end',
+    problem: 'You want an assistant that can actually talk to your customers: in your app, on WhatsApp, or over the phone.',
+    offer: 'I build the whole path: LLM orchestration, real-time speech with LiveKit, Deepgram and ElevenLabs, telephony through Twilio and Asterisk, WhatsApp messaging, and the Stripe billing around it.',
+    proof: 'Cut Instack AI’s voice agent response time from 2 or 3 seconds to about one, and built DataQueue’s conversational AI platform end to end.',
+  },
   {
     title: 'AI-built MVP to production',
     problem: 'You built your MVP with Lovable, Bolt, v0, Replit or Cursor. It proved the idea, and now it has to hold up with real users, real money and a growing team.',
     offer: 'It starts with a fixed-price audit and a ranked fix list in 48 hours. Then I either harden what you have in days or move it to a production codebase your team owns, and can stay on as your fractional CTO.',
     proof: 'I run Next.js, Supabase and Vercel in production at BidSource and Yalla Bites, and built the Stripe billing and payouts at Instack AI and Yalla Bites.',
     href: '/mvp-to-production/',
+    linkLabel: 'See what’s included and pricing',
   },
   {
     title: 'Fractional CTO',
     problem: 'You need senior technical leadership, but not a full-time CTO yet.',
-    offer: 'I join your team part-time to own architecture decisions, review code, mentor engineers, and set up an AI-assisted workflow (Claude Code, Cursor, custom subagents) that your team can keep running.',
-    proof: 'Leading a four-engineer team at Instack AI today. At Coretava I led 6 to 10 engineers and split them into frontend and backend units: 50% fewer cross-team blockers and 25% faster sprints.',
-  },
-  {
-    title: 'AI and voice features, end to end',
-    problem: 'You want an assistant that can actually talk to your customers: in your app, on WhatsApp, or over the phone.',
-    offer: 'I build the whole path: LLM orchestration, real-time speech with LiveKit, Deepgram and ElevenLabs, telephony through Twilio and Asterisk, WhatsApp messaging, and the Stripe billing around it.',
-    proof: 'Cut Instack AI’s voice agent response time from 2 or 3 seconds to about one, and built DataQueue’s conversational AI platform end to end.',
+    offer: 'I join your team part-time to own architecture decisions, review code, mentor engineers, and set up an agentic workflow (Claude Code, Cursor, custom subagents) that your team can keep running.',
+    proof: 'Led a four-engineer team at Instack AI. At Coretava I led 6 to 10 engineers and split them into frontend and backend units: 50% fewer cross-team blockers and 25% faster sprints.',
   },
   {
     title: 'Platform and DevOps',
@@ -320,7 +331,7 @@ export const RESULTS = [
 export const FAQ = [
   {
     question: 'What does an engagement look like?',
-    answer: 'Usually one of three shapes: a fixed-scope build, such as a voice agent or a set of integrations; an architecture or infrastructure review with a written plan; or a part-time fractional CTO role. We pick the shape on the first call.',
+    answer: 'Usually one of three shapes: a fixed-scope build, such as an AI agent or a set of integrations; an architecture or infrastructure review with a written plan; or a part-time fractional CTO role. We pick the shape on the first call.',
   },
   {
     question: 'How much does it cost?',
@@ -336,7 +347,7 @@ export const FAQ = [
   },
   {
     question: 'How do you use AI tools?',
-    answer: 'Heavily, and on purpose. I vibe-code prototypes and internal tools to test ideas in hours, then switch to agentic coding for production: Claude Code, Cursor, custom subagents and MCP servers handle exploration, review and routine code, while I own the architecture and review and test every change before it ships.',
+    answer: 'Heavily, and on purpose. I use them to test ideas in hours, then build for production the same way with more structure: Claude Code, Cursor, custom subagents and MCP servers handle exploration, review and routine code, while I own the architecture and review and test every change before it ships.',
   },
 ];
 
@@ -348,6 +359,6 @@ export const STACK_SUMMARY = [
 ];
 
 export const AI_WORKFLOW = [
-  'Vibe coding for prototypes', 'Agentic coding', 'Claude Code', 'Cursor',
+  'Agentic coding', 'Claude Code', 'Cursor',
   'Custom subagents', 'MCP servers', 'Context engineering',
 ];

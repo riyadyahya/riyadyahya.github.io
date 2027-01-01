@@ -20,6 +20,9 @@ const yearRange = (start: Date, end?: Date) => {
   return `${start.getFullYear()} – ${end ? end.getFullYear() : 'now'}`;
 };
 
+const clientNames = (past: boolean) =>
+  CLIENTS.filter((c) => Boolean(c.past) === past).map((c) => c.name).join(', ');
+
 const Experience = () => {
   const companies = Object.values(EXPERIENCE) as Company[];
   const independent = companies.find((c) => c.featured);
@@ -45,7 +48,7 @@ const Experience = () => {
           <li className="grid gap-1 py-5 sm:grid-cols-[200px_1fr_auto] sm:gap-8">
             <span className="text-[15px] font-medium text-neutral-950">Independent</span>
             <span className="text-[15px] leading-[1.6] text-neutral-700">
-              Consultant for {CLIENTS.map((c) => c.name).join(', ')}
+              Consultant for {clientNames(false)}. Previously {clientNames(true)}.
             </span>
             <span className="text-[13px] text-neutral-600 tabular-nums sm:pt-0.5">{companySpan(independent)}</span>
           </li>
@@ -84,7 +87,7 @@ const Experience = () => {
         {STACK_SUMMARY.join(', ')}.
       </p>
       <p className="mt-3 text-[15px] leading-[1.65] text-neutral-700 max-w-[62ch]">
-        <span className="font-medium text-neutral-950">AI-native workflow: </span>
+        <span className="font-medium text-neutral-950">Agentic workflow: </span>
         {AI_WORKFLOW.join(', ')}.
       </p>
       <Link
