@@ -1,110 +1,48 @@
-# Portfolio Website
+# riyadyahya.github.io
 
-A modern, responsive portfolio website built with Next.js and Tailwind CSS, showcasing my experience as a Senior Software Engineer. This portfolio serves as both a professional showcase and a demonstration of modern web development practices.
+My portfolio and résumé site: [riyadyahya.github.io](https://riyadyahya.github.io). It's a static Next.js site, hosted on GitHub Pages.
 
-## ✨ Features
+## Stack
 
-- 🎨 Modern, responsive design with smooth animations
-- 🌙 Dark mode support with system preference detection
-- 📱 Mobile-first approach with optimized layouts
-- ⚡ Fast performance with Next.js static generation
-- 🎯 SEO optimized with metadata and sitemap
-- 🔍 Accessible following WCAG guidelines
-- 📊 Analytics integration
-- 🔄 Automatic deployment with GitHub Actions
-- 📝 Blog section for sharing insights
-- 🔗 Social media integration
+- Next.js 16 (App Router, static export) and React 19
+- TypeScript
+- Tailwind CSS 4
+- GitHub Actions and GitHub Pages
 
-## 🛠️ Tech Stack
+## Run it locally
 
-- **Framework**: Next.js 14 (App Router)
-- **Language**: TypeScript
-- **Styling**: Tailwind CSS
-- **Deployment**: GitHub Pages
-- **CI/CD**: GitHub Actions
-- **Analytics**: Vercel Analytics
-- **Content**: MDX for blog posts
-- **Testing**: Jest & React Testing Library
-- **Linting**: ESLint & Prettier
+You need Node.js 24, the version CI uses, and pnpm 10 (`corepack enable` picks up the version pinned in `package.json`).
 
-## 🚀 Getting Started
-
-### Prerequisites
-
-- Node.js 20.x or later
-- pnpm 10.x (`corepack enable` picks up the version pinned in `package.json`)
-- Git
-
-### Development
-
-1. Clone the repository:
 ```bash
 git clone https://github.com/riyadyahya/riyadyahya.github.io.git
 cd riyadyahya.github.io
-```
-
-2. Install dependencies:
-```bash
 pnpm install
-```
-
-3. Run the development server:
-```bash
 pnpm dev
 ```
 
-4. Open [http://localhost:3000](http://localhost:3000) in your browser.
+Then open [http://localhost:3000](http://localhost:3000).
 
-### Building for Production
+- `pnpm lint` runs ESLint.
+- `pnpm build` exports the static site to `out/`.
 
-```bash
-pnpm build
-```
+## Where things live
 
-The static site is exported to `out/`.
+| Path | What it holds |
+| - | - |
+| `src/constants.ts` | Nearly all the content: intro, services, results, clients, work history, skills and FAQ |
+| `src/app/` | Pages, including the résumé, the service pages, `llms.txt`, the sitemap and the social image |
+| `src/components/` | The sections the pages are built from |
+| `src/structuredData.ts` | Schema.org data for search engines |
 
-## 📦 Project Structure
+## Deployment
 
-```
-portfolio/
-├── app/                 # Next.js app directory
-│   ├── blog/           # Blog posts and pages
-│   ├── components/     # Reusable React components
-│   ├── styles/        # Global styles and Tailwind config
-│   └── utils/         # Utility functions and helpers
-├── public/            # Static assets
-├── content/           # MDX content for blog
-└── tests/            # Test files
-```
+Every push to `main` builds the site and publishes it with the [Deploy to GitHub Pages](.github/workflows/deploy.yml) workflow. You can also run that workflow by hand from the Actions tab.
 
-## 🚀 Deployment
+## License
 
-This portfolio is automatically deployed to GitHub Pages using GitHub Actions. The deployment process is triggered on every push to the main branch.
+[MIT](LICENSE)
 
-### Automatic Deployment
-1. Push your changes to the main branch
-2. GitHub Actions will automatically:
-   - Build the Next.js application
-   - Generate static files
-   - Deploy to GitHub Pages
-3. Your site will be available at `https://riyadyahya.github.io`
+## Contact
 
-### Manual Deployment
-If needed, you can manually trigger the deployment:
-1. Go to the Actions tab in your GitHub repository
-2. Select the "Deploy to GitHub Pages" workflow
-3. Click "Run workflow"
-
-## 🤝 Contributing
-
-Contributions are welcome! Please feel free to submit a Pull Request. For major changes, please open an issue first to discuss what you would like to change.
-
-## 📝 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## 📫 Contact
-
+- LinkedIn: [Riyad Yahya](https://www.linkedin.com/in/riyad-yahya/)
 - GitHub: [@riyadyahya](https://github.com/riyadyahya)
-- LinkedIn: [Riyad Yahya](https://linkedin.com/in/riyadyahya)
-- Portfolio: [riyadyahya.github.io](https://riyadyahya.github.io)

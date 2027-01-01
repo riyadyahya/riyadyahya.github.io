@@ -22,7 +22,7 @@ const Services = () => {
                     href={s.href}
                     className="font-medium text-accent underline decoration-accent/30 underline-offset-4 hover:text-accent-strong hover:decoration-accent-strong"
                   >
-                    See what&apos;s included and pricing
+                    {s.linkLabel}
                   </Link>
                 </p>
               )}

@@ -12,6 +12,7 @@ const navItems = [
 ];
 
 const pageLinks = [
+  { name: 'Codebase audit', href: '/ai-codebase-audit/' },
   { name: 'MVP to production', href: '/mvp-to-production/' },
   { name: 'Résumé', href: '/resume/' },
 ];
@@ -39,7 +40,7 @@ const Navbar = () => {
             Riyad Yahya
           </Link>
 
-          <nav aria-label="Main" className="hidden lg:flex items-center gap-6 text-[14px] text-neutral-600">
+          <nav aria-label="Main" className="hidden lg:flex items-center gap-5 whitespace-nowrap text-[14px] text-neutral-600">
             {navItems.map((item) => (
               <a key={item.name} href={item.href} className="hover:text-neutral-950 transition-colors">
                 {item.name}

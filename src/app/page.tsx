@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Hero from '@/components/Hero';
 import Services from '@/components/Services';
+import Plugins from '@/components/Plugins';
 import Results from '@/components/Results';
 import Experience from '@/components/Experience';
 import FAQ from '@/components/FAQ';
@@ -18,6 +19,7 @@ export default function Home() {
       <JsonLd data={faqJsonLd} />
       <Hero />
       <Services />
+      <Plugins />
       <Results />
       <Experience />
       <FAQ />

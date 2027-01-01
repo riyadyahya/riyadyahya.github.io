@@ -1,19 +1,21 @@
 import {
   AI_WORKFLOW,
   AUDIT_PRICE,
+  CERTIFICATIONS,
   CLIENTS,
   CONTACT_INFO,
   EDUCATION,
   EXPERIENCE,
   FAQ,
   PERSONAL_INFO,
+  PLUGINS,
   RESULTS,
   SERVICES,
   SITE_URL,
   SKILLS_DETAILED,
   STACK_SUMMARY,
 } from '@/constants';
-import { formatDateRange } from '@/utils/dates';
+import { formatDateRange, formatMonthYear } from '@/utils/dates';
 import { bulletList, link, markdownDocument, markdownResponse } from '@/utils/markdown';
 
 export const dynamic = 'force-static';
@@ -44,6 +46,12 @@ const mvpToProduction = [
   ]),
 ];
 
+const plugins = PLUGINS.flatMap((p) => [
+  `### ${p.company}: ${p.title}`,
+  p.body,
+  `Stack: ${p.stack.join(', ')}. ${link(p.link.label, p.link.href)}`,
+]);
+
 const results = RESULTS.flatMap((r) => [
   `### ${r.company}: ${r.title}`,
   r.body,
@@ -53,7 +61,7 @@ const results = RESULTS.flatMap((r) => [
 const clients = [
   '#### Selected clients',
   ...CLIENTS.flatMap((client) => [
-    `**${link(client.name, client.website)}**${client.legalName ? ` (${client.legalName})` : ''}, ${client.role}`,
+    `**${link(client.name, client.website)}**${client.legalName ? ` (${client.legalName})` : ''}, ${client.role}${client.endDate ? ` (until ${formatMonthYear(client.endDate)})` : ''}`,
     bulletList(client.achievements),
   ]),
 ];
@@ -69,7 +77,7 @@ const experience = Object.values(EXPERIENCE).flatMap((company) =>
 
 const skills = bulletList([
   `Day-to-day stack: ${STACK_SUMMARY.join(', ')}`,
-  `AI-native workflow: ${AI_WORKFLOW.join(', ')}`,
+  `Agentic workflow: ${AI_WORKFLOW.join(', ')}`,
   ...Object.entries(SKILLS_DETAILED).map(([category, items]) => `${category}: ${items.join(', ')}`),
 ]);
 
@@ -91,12 +99,17 @@ export function GET() {
       '## Services',
       ...services,
       ...mvpToProduction,
+      '## Live agent plugins',
+      'All three are in Claude’s plugin directory.',
+      ...plugins,
       '## Selected results',
       ...results,
       '## Experience',
       ...experience,
       '## Skills',
       skills,
+      '## Certifications',
+      bulletList(CERTIFICATIONS.map((c) => `${c.name}, ${c.issuer} (${formatMonthYear(c.date)})`)),
       '## Education',
       `${EDUCATION.degree}, ${EDUCATION.university} (${formatDateRange(EDUCATION.startDate, EDUCATION.endDate)})`,
       '## FAQ',

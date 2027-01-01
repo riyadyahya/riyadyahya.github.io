@@ -12,6 +12,9 @@ const Footer = () => {
           </p>
         </div>
         <nav aria-label="Footer" className="flex flex-wrap gap-x-5 gap-y-2 text-[14px] text-neutral-600">
+          <Link href="/ai-codebase-audit/" className="hover:text-neutral-950">
+            Codebase audit
+          </Link>
           <Link href="/mvp-to-production/" className="hover:text-neutral-950">
             MVP to production
           </Link>
